@@ -75,6 +75,12 @@ DOMAIN,cache8-tyo3.steamcontent.com
 DOMAIN,cache9-tyo3.steamcontent.com
 DOMAIN,cache10-tyo3.steamcontent.com
 
+# 京东 CDN 图片
+DOMAIN-SUFFIX,360buyimg.com
+DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,jcloud-cdn.com
+DOMAIN-SUFFIX,jcloudimg.com
+
 # 其他域名
 DOMAIN-SUFFIX,time.windows.com
 DOMAIN-SUFFIX,lanzov.com
