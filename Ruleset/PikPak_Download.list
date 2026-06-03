@@ -1,0 +1,8 @@
+# PikPak 网盘下载 CDN 域名规则
+# 说明: PikPak 的文件下载 CDN 全部走 dl-*.mypikpak.net 这类 dl- 前缀主机名
+#       主站/API 在 mypikpak.com 系(由 PreProxy.list 覆盖,走代理)
+#       用 DOMAIN-WILDCARD 实现精确匹配: 只命中 dl-*.mypikpak.net
+#       Mihomo 官方支持(mihomo PR #2124 实现,通配符 * 匹配任意字符串,? 匹配单字符)
+# 来源: 实际抓取 mihomo fake-IP 池验证(2 个 CDN 节点: dl-z01a-0055 / dl-a10b-0863)
+
+DOMAIN-WILDCARD,dl-*.mypikpak.net
