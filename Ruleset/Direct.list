@@ -80,6 +80,7 @@ DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jcloud-cdn.com
 DOMAIN-SUFFIX,jcloudimg.com
+DOMAIN-SUFFIX,jinkeservice.com
 
 # 其他域名
 DOMAIN-SUFFIX,time.windows.com
@@ -93,7 +94,6 @@ IP-CIDR,219.146.1.66/32,no-resolve
 # 国内 DNS
 DOMAIN-SUFFIX,dns.alidns.com
 DOMAIN-SUFFIX,doh.pub
-IP-CIDR,219.146.1.66/32,no-resolve
 IP-CIDR,219.147.1.66/32,no-resolve
 IP-CIDR,119.29.29.29/32,no-resolve
 IP-CIDR,223.5.5.5/32,no-resolve
@@ -101,4 +101,3 @@ IP-CIDR,223.6.6.6/32,no-resolve
 IP-CIDR,180.76.76.76/32,no-resolve
 IP-CIDR,114.114.114.114/32,no-resolve
 IP-CIDR,114.114.115.115/32,no-resolve
-
