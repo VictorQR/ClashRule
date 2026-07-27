@@ -3,6 +3,9 @@
 
 # 个人补充列表 (MyList)
 
+# Apple App Store 下载
+DOMAIN,iosapps.itunes.apple.com
+
 DOMAIN-SUFFIX,opencode.ai
 
 # 油猴
