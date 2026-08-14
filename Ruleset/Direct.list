@@ -88,6 +88,29 @@ DOMAIN-SUFFIX,jcloud-cdn.com
 DOMAIN-SUFFIX,jcloudimg.com
 DOMAIN-SUFFIX,jinkeservice.com
 
+# 字节跳动国内域 (覆盖 MetaCubeX cn.mrs 缺失的字节核心后缀)
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN-SUFFIX,bytedance.com
+DOMAIN-SUFFIX,iesdouyin.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,volces.com
+DOMAIN-SUFFIX,volcengine.com
+DOMAIN-SUFFIX,bytedns1.com
+DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,bytecdn.com
+DOMAIN-SUFFIX,byteimg.com
+DOMAIN-SUFFIX,byteic.com
+DOMAIN-SUFFIX,huoshan.cc
+DOMAIN-SUFFIX,huoshan.com
+DOMAIN-SUFFIX,feishu.net
+DOMAIN-SUFFIX,feishuapp.com
+DOMAIN-SUFFIX,larksuite.com
+DOMAIN-SUFFIX,ixigua.com
+DOMAIN-SUFFIX,pipixia.com
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,bytelink.com
+
 # 其他域名
 DOMAIN-SUFFIX,time.windows.com
 DOMAIN-SUFFIX,lanzov.com
