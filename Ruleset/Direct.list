@@ -89,6 +89,8 @@ DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,jcloud-cdn.com
 DOMAIN-SUFFIX,jcloudimg.com
 DOMAIN-SUFFIX,jinkeservice.com
+# 金科服务 OA / 巡航管家
+DOMAIN-SUFFIX,tq-service.com
 
 # 字节跳动国内域 (覆盖 MetaCubeX cn.mrs 缺失的字节核心后缀)
 DOMAIN-SUFFIX,snssdk.com
